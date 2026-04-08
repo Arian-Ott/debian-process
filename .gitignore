@@ -1,0 +1,14 @@
+# TLC model checker output
+states/
+*.tlc
+*.out
+
+# TLA+ Toolbox
+*.toolbox/
+
+# Generated files
+MC.tla
+MC.cfg
+MC_TE.tla
+TE.tla
+.vscode 
